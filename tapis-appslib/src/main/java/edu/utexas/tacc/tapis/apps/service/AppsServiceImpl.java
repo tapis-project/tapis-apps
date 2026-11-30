@@ -1713,7 +1713,7 @@ public class AppsServiceImpl implements AppsService
   private App createUpdatedApp(App origApp, App putApp)
   {
     // Rather than exposing otherwise unnecessary setters we use a special constructor.
-    App updatedApp = new App(putApp, origApp.getTenant(), origApp.getId(), origApp.getVersion()); // TODO should this be app.getTenant
+    App updatedApp = new App(putApp, origApp.getTenant(), origApp.getId(), origApp.getVersion());
     updatedApp.setOwner(origApp.getOwner());
     updatedApp.setEnabled(origApp.isEnabled());
     updatedApp.setVersionEnabled(origApp.isVersionEnabled());
